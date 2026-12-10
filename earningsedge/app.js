@@ -132,7 +132,7 @@ function trajArrow(dir) {
 const PROVIDERS = {
   openai:    { name: 'OpenAI',    url: 'https://api.openai.com/v1/chat/completions', keyHeader: k => ({ 'Authorization': 'Bearer ' + k }), defaultModel: 'gpt-4o',          costHint: '~$0.15–0.40/breakdown', inRate: 2.5, outRate: 10 },
   xai:       { name: 'xAI',       url: 'https://api.x.ai/v1/chat/completions',       keyHeader: k => ({ 'Authorization': 'Bearer ' + k }), defaultModel: 'grok-3',           costHint: '~$0.15–0.40/breakdown', inRate: 3,   outRate: 15, approxRate: true },
-  anthropic: { name: 'Anthropic', url: 'https://api.anthropic.com/v1/messages',      keyHeader: k => ({ 'x-api-key': k, 'anthropic-version': '2023-06-01', 'anthropic-dangerous-direct-browser-access': 'true' }), defaultModel: 'claude-sonnet-4-5', costHint: '~$0.40–0.60/breakdown', inRate: 3, outRate: 15, corsNote: true },
+  anthropic: { name: 'Anthropic', url: 'https://api.anthropic.com/v1/messages',      keyHeader: k => ({ 'x-api-key': k, 'anthropic-version': '2023-06-01', 'anthropic-dangerous-direct-browser-access': 'true' }), defaultModel: 'claude-sonnet-5-5', costHint: '~$0.40–0.60/breakdown', inRate: 2, outRate: 10, corsNote: true },
   gemini: { name: 'Gemini', url: 'https://generativelanguage.googleapis.com/v1beta/models', keyHeader: k => ({}), defaultModel: 'gemini-3.5-flash-lite', costHint: '~$0.15–0.30/breakdown', inRate: 0.5, outRate: 2, gemini: true },
 };
 function getDefaultModel(provider) {
