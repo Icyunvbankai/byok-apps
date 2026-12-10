@@ -68,7 +68,7 @@ const PROVIDERS = {
   anthropic: {
     name: 'Anthropic', url: 'https://api.anthropic.com/v1/messages',
     keyHeader: k => ({ 'x-api-key': k, 'anthropic-version': '2023-06-01', 'anthropic-dangerous-direct-browser-access': 'true' }),
-    defaultModel: 'claude-sonnet-4-5', budgetModel: 'claude-haiku-4-5',
+    defaultModel: 'claude-sonnet-5-5', budgetModel: 'claude-haiku-4-5',
     costHint: '~$0.40/mock', budgetHint: '~$0.05/mock', corsNote: true,
   },
   gemini: {
