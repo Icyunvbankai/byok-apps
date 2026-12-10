@@ -206,7 +206,7 @@ const esc = s => String(s == null ? '' : s).replace(/[&<>"']/g, c => ({ '&': '&a
 const PROVIDERS = {
   openai:    { name: 'OpenAI',    url: 'https://api.openai.com/v1/chat/completions', keyHeader: k => ({ 'Authorization': 'Bearer ' + k }), defaultModel: 'gpt-4o-mini', flagshipModel: 'gpt-4o', costHint: '~$0.02–0.05/offer' },
   xai:       { name: 'xAI',       url: 'https://api.x.ai/v1/chat/completions',       keyHeader: k => ({ 'Authorization': 'Bearer ' + k }), defaultModel: 'grok-3-mini',  flagshipModel: 'grok-3',  costHint: '~$0.02–0.05/offer' },
-  anthropic: { name: 'Anthropic', url: 'https://api.anthropic.com/v1/messages',      keyHeader: k => ({ 'x-api-key': k, 'anthropic-version': '2023-06-01', 'anthropic-dangerous-direct-browser-access': 'true' }), defaultModel: 'claude-haiku-4-5', flagshipModel: 'claude-sonnet-4-5', costHint: '~$0.03–0.08/offer', corsNote: true },
+  anthropic: { name: 'Anthropic', url: 'https://api.anthropic.com/v1/messages',      keyHeader: k => ({ 'x-api-key': k, 'anthropic-version': '2023-06-01', 'anthropic-dangerous-direct-browser-access': 'true' }), defaultModel: 'claude-haiku-4-5', flagshipModel: 'claude-sonnet-5-5', costHint: '~$0.03–0.08/offer', corsNote: true },
   gemini: { name: 'Gemini', url: 'https://generativelanguage.googleapis.com/v1beta/models', keyHeader: k => ({}), defaultModel: 'gemini-3.5-flash-lite', flagshipModel: 'gemini-3.5-flash-lite', costHint: '~$0.03–0.08/offer', gemini: true },
 };
 
