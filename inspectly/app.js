@@ -249,14 +249,14 @@ function runSelfTests() {
 const PROVIDERS = {
   openai:    { name: 'OpenAI',    url: 'https://api.openai.com/v1/chat/completions', keyHeader: k => ({ 'Authorization': 'Bearer ' + k }), defaultModel: 'gpt-4o-mini', carefulModel: 'gpt-4o', costHint: '~$0.01–0.04/report', corsNote: false },
   xai:       { name: 'xAI',       url: 'https://api.x.ai/v1/chat/completions',       keyHeader: k => ({ 'Authorization': 'Bearer ' + k }), defaultModel: 'grok-4-fast', carefulModel: 'grok-4', costHint: '~$0.01–0.04/report', corsNote: false },
-  anthropic: { name: 'Anthropic', url: 'https://api.anthropic.com/v1/messages',      keyHeader: k => ({ 'x-api-key': k, 'anthropic-version': '2023-06-01', 'anthropic-dangerous-direct-browser-access': 'true' }), defaultModel: 'claude-haiku-4-5', carefulModel: 'claude-sonnet-4-5', costHint: '~$0.01–0.04/report', corsNote: true },
+  anthropic: { name: 'Anthropic', url: 'https://api.anthropic.com/v1/messages',      keyHeader: k => ({ 'x-api-key': k, 'anthropic-version': '2023-06-01', 'anthropic-dangerous-direct-browser-access': 'true' }), defaultModel: 'claude-haiku-4-5', carefulModel: 'claude-sonnet-5-5', costHint: '~$0.01–0.04/report', corsNote: true },
   gemini: { name: 'Gemini', url: 'https://generativelanguage.googleapis.com/v1beta/models', keyHeader: k => ({}), defaultModel: 'gemini-3.5-flash-lite', carefulModel: 'gemini-3.5-flash-lite', costHint: '~$0.01–0.04/report', gemini: true },
 };
 /* Approx per-1M-token prices [input, output] for cost display. */
 const MODEL_PRICES = {
   'gpt-4o-mini': [0.15, 0.60], 'gpt-4o': [2.50, 10.00],
   'grok-4-fast': [0.20, 0.50], 'grok-4': [3.00, 15.00],
-  'claude-haiku-4-5': [1.00, 5.00], 'claude-sonnet-4-5': [3.00, 15.00],
+  'claude-haiku-4-5': [1.00, 5.00], 'claude-sonnet-5-5': [2.00, 10.00],
 };
 
 function buildExtractPrompt(reportText) {
